@@ -25,7 +25,6 @@
     "@sdkwork/notes-pc-i18n": "workspace:*",
     "@sdkwork/notes-pc-types-commons": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
     "sonner": "catalog:"
   },
   "devDependencies": {
@@ -33,5 +32,8 @@
     "typescript": "catalog:",
     "vite": "catalog:",
     "vite-plugin-dts": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

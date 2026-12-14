@@ -38,10 +38,14 @@ packages:
   - "../sdkwork-search/apps/sdkwork-search-pc/packages/sdkwork-search-pc-react"
   - "../sdkwork-search/apps/sdkwork-search-common/packages/sdkwork-search-contracts"
   - "../sdkwork-drive/sdks/sdkwork-drive-app-sdk/sdkwork-drive-app-sdk-typescript"
+  - "../sdkwork-appbase/packages/common/intelligence/sdkwork-featured-contracts"
+  - "../sdkwork-drive/apps/sdkwork-drive-common/packages/sdkwork-drive-upload-image-core"
+  - "../sdkwork-drive/apps/sdkwork-drive-pc/packages/sdkwork-drive-pc-upload-image"
+  - "../sdkwork-agents/apps/sdkwork-agents-pc/packages/sdkwork-agents-pc-agent-selector"
 
 catalog:
-  react: ^19.2.8
-  react-dom: ^19.2.8
+  react: ^19.3.1
+  react-dom: ^19.3.1
   "@types/react": ^19.2.14
   "@types/react-dom": ^19.2.3
   typescript: ^6.0.2

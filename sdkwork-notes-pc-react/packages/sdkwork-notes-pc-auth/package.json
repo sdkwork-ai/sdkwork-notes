@@ -23,8 +23,7 @@
     "@sdkwork/auth-runtime-pc-react": "workspace:*",
     "@sdkwork/notes-pc-core": "workspace:*",
     "@sdkwork/notes-pc-i18n": "workspace:*",
-    "@sdkwork/ui-pc-react": "workspace:*",
-    "react": "catalog:"
+    "@sdkwork/ui-pc-react": "workspace:*"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.6",
@@ -33,5 +32,8 @@
     "vite": "catalog:",
     "vite-plugin-dts": "catalog:",
     "vitest": "^4.1.2"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

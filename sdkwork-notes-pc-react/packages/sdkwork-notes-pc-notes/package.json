@@ -41,7 +41,6 @@
     "@tiptap/react": "catalog:",
     "@tiptap/starter-kit": "catalog:",
     "lucide-react": "catalog:",
-    "react": "catalog:",
     "react-router-dom": "catalog:",
     "zustand": "catalog:"
   },
@@ -51,5 +50,8 @@
     "vite": "catalog:",
     "vite-plugin-dts": "catalog:",
     "vitest": "^4.1.2"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

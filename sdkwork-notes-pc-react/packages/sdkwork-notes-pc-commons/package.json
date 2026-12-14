@@ -19,14 +19,16 @@
   },
   "dependencies": {
     "@sdkwork/utils": "workspace:*",
-    "@sdkwork/notes-pc-types-commons": "workspace:*",
-    "react": "catalog:",
-    "react-dom": "catalog:"
+    "@sdkwork/notes-pc-types-commons": "workspace:*"
   },
   "devDependencies": {
     "@types/react": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vite-plugin-dts": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

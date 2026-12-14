@@ -44,7 +44,6 @@
     "@sdkwork/notes-pc-sync-commons": "workspace:*",
     "@sdkwork/notes-pc-types-commons": "workspace:*",
     "@sdkwork/sdk-common": "workspace:*",
-    "react": "catalog:",
     "zustand": "catalog:",
     "@sdkwork/notes-app-sdk": "workspace:*"
   },
@@ -54,5 +53,8 @@
     "vite": "catalog:",
     "vite-plugin-dts": "catalog:",
     "vitest": "^4.1.2"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
