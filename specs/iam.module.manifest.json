@@ -8,172 +8,406 @@
       {
         "code": "notes.ai_jobs.write",
         "description": "Permission notes.ai_jobs.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_ai_jobs"
       },
       {
         "code": "notes.ai_suggestions.feedback.write",
         "description": "Permission notes.ai_suggestions.feedback.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_ai_suggestions_feedback"
       },
       {
         "code": "notes.ai_suggestions.write",
         "description": "Permission notes.ai_suggestions.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_ai_suggestions"
       },
       {
         "code": "notes.backend.ai_jobs.read",
         "description": "Permission notes.backend.ai_jobs.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_ai_jobs"
       },
       {
         "code": "notes.backend.ai_jobs.write",
         "description": "Permission notes.backend.ai_jobs.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_ai_jobs"
       },
       {
         "code": "notes.backend.ai_suggestions.feedback.read",
         "description": "Permission notes.backend.ai_suggestions.feedback.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_ai_suggestions_feedback"
       },
       {
         "code": "notes.backend.ai_suggestions.write",
         "description": "Permission notes.backend.ai_suggestions.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_ai_suggestions"
       },
       {
         "code": "notes.backend.diagnostics.read",
         "description": "Permission notes.backend.diagnostics.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_diagnostics"
       },
       {
         "code": "notes.backend.diagnostics.write",
         "description": "Permission notes.backend.diagnostics.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_diagnostics"
       },
       {
         "code": "notes.backend.index_jobs.read",
         "description": "Permission notes.backend.index_jobs.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_index_jobs"
       },
       {
         "code": "notes.backend.index_jobs.write",
         "description": "Permission notes.backend.index_jobs.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_index_jobs"
       },
       {
         "code": "notes.backend.projections.rebuild",
         "description": "Permission notes.backend.projections.rebuild",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_projections"
       },
       {
         "code": "notes.backend.workspaces.read",
         "description": "Permission notes.backend.workspaces.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_workspaces"
       },
       {
         "code": "notes.backend.workspaces.write",
         "description": "Permission notes.backend.workspaces.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_backend_workspaces"
       },
       {
         "code": "notes.open.exports.read",
         "description": "Permission notes.open.exports.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_exports"
       },
       {
         "code": "notes.open.exports.write",
         "description": "Permission notes.open.exports.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_exports"
       },
       {
         "code": "notes.open.pages.content.read",
         "description": "Permission notes.open.pages.content.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages_content"
       },
       {
         "code": "notes.open.pages.content.write",
         "description": "Permission notes.open.pages.content.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages_content"
       },
       {
         "code": "notes.open.pages.read",
         "description": "Permission notes.open.pages.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages"
       },
       {
         "code": "notes.open.pages.versions.read",
         "description": "Permission notes.open.pages.versions.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages_versions"
       },
       {
         "code": "notes.open.pages.versions.write",
         "description": "Permission notes.open.pages.versions.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages_versions"
       },
       {
         "code": "notes.open.pages.write",
         "description": "Permission notes.open.pages.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_pages"
       },
       {
         "code": "notes.open.search.query",
         "description": "Permission notes.open.search.query",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_search"
       },
       {
         "code": "notes.open.workspaces.read",
         "description": "Permission notes.open.workspaces.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_open_workspaces"
       },
       {
         "code": "notes.pages.ai_suggestions.read",
         "description": "Permission notes.pages.ai_suggestions.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages_ai_suggestions"
       },
       {
         "code": "notes.pages.content.read",
         "description": "Permission notes.pages.content.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages_content"
       },
       {
         "code": "notes.pages.content.write",
         "description": "Permission notes.pages.content.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages_content"
       },
       {
         "code": "notes.pages.read",
         "description": "Permission notes.pages.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages"
       },
       {
         "code": "notes.pages.versions.read",
         "description": "Permission notes.pages.versions.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages_versions"
       },
       {
         "code": "notes.pages.versions.write",
         "description": "Permission notes.pages.versions.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages_versions"
       },
       {
         "code": "notes.pages.write",
         "description": "Permission notes.pages.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_pages"
       },
       {
         "code": "notes.search.query",
         "description": "Permission notes.search.query",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_search"
       },
       {
         "code": "notes.workspaces.read",
         "description": "Permission notes.workspaces.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_workspaces"
       },
       {
         "code": "notes.workspaces.write",
         "description": "Permission notes.workspaces.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "notes.notes_workspaces"
+      }
+    ],
+    "groups": [
+      {
+        "code": "notes.notes_ai_jobs",
+        "name": "Ai Jobs",
+        "description": "Permission bundle owned by notes for ai_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_ai_suggestions",
+        "name": "Ai Suggestions",
+        "description": "Permission bundle owned by notes for ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_ai_suggestions_feedback",
+        "name": "Ai Suggestions Feedback",
+        "description": "Permission bundle owned by notes for ai_suggestions.feedback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_ai_jobs",
+        "name": "Backend Ai Jobs",
+        "description": "Permission bundle owned by notes for backend.ai_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_ai_suggestions",
+        "name": "Backend Ai Suggestions",
+        "description": "Permission bundle owned by notes for backend.ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_ai_suggestions_feedback",
+        "name": "Backend Ai Suggestions Feedback",
+        "description": "Permission bundle owned by notes for backend.ai_suggestions.feedback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_diagnostics",
+        "name": "Backend Diagnostics",
+        "description": "Permission bundle owned by notes for backend.diagnostics",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_index_jobs",
+        "name": "Backend Index Jobs",
+        "description": "Permission bundle owned by notes for backend.index_jobs",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_projections",
+        "name": "Backend Projections",
+        "description": "Permission bundle owned by notes for backend.projections",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_backend_workspaces",
+        "name": "Backend Workspaces",
+        "description": "Permission bundle owned by notes for backend.workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_exports",
+        "name": "Open Exports",
+        "description": "Permission bundle owned by notes for open.exports",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_pages",
+        "name": "Open Pages",
+        "description": "Permission bundle owned by notes for open.pages",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_pages_content",
+        "name": "Open Pages Content",
+        "description": "Permission bundle owned by notes for open.pages.content",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_pages_versions",
+        "name": "Open Pages Versions",
+        "description": "Permission bundle owned by notes for open.pages.versions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_search",
+        "name": "Open Search",
+        "description": "Permission bundle owned by notes for open.search",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_open_workspaces",
+        "name": "Open Workspaces",
+        "description": "Permission bundle owned by notes for open.workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_pages",
+        "name": "Pages",
+        "description": "Permission bundle owned by notes for pages",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_pages_ai_suggestions",
+        "name": "Pages Ai Suggestions",
+        "description": "Permission bundle owned by notes for pages.ai_suggestions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_pages_content",
+        "name": "Pages Content",
+        "description": "Permission bundle owned by notes for pages.content",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_pages_versions",
+        "name": "Pages Versions",
+        "description": "Permission bundle owned by notes for pages.versions",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_search",
+        "name": "Search",
+        "description": "Permission bundle owned by notes for search",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "notes.notes_workspaces",
+        "name": "Workspaces",
+        "description": "Permission bundle owned by notes for workspaces",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   },
