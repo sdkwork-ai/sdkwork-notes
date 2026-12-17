@@ -28,7 +28,7 @@
 //! | Need | Drive API |
 //! | --- | --- |
 //! | node by tenant + id, active | `DriveUploaderStore::find_active_node` (`SqlUploaderStore`) |
-//! | its space by tenant + id, active | `DriveUploaderStore::find_active_space` (`SqlUploaderStore`) |
+//! | its space by tenant + id, active | `DriveUploaderStore::find_space` + `lifecycle_status == "active"` (`SqlUploaderStore`) |
 //! | effective node role | `SqlDrivePermissionService::resolve_effective_node_access` + `allows_role` |
 //! | space owner shortcut | `SqlDrivePermissionService::is_space_owner` |
 //! | space permission anchor | `SqlDrivePermissionService::resolve_space_permission_anchor_node` |
@@ -222,10 +222,10 @@ impl InProcessDrivePageContentPort {
         context: &'static str,
     ) -> Result<(), NotesProductError> {
         let space = SqlUploaderStore::new(self.pool.clone())
-            .find_active_space(tenant_id, &node.space_id)
+            .find_space(tenant_id, &node.space_id)
             .await
             .map_err(|error| drive_error(context, error))?;
-        if space.is_none() {
+        if !space.is_some_and(|space| space.lifecycle_status == "active") {
             return Err(NotesProductError::Internal(format!(
                 "{context}: Drive space {} is not active in this tenant",
                 node.space_id
@@ -963,7 +963,8 @@ mod tests {
         let source = production_source();
         for needle in [
             "find_active_node(",
-            "find_active_space(",
+            "find_space(",
+            "lifecycle_status == \"active\"",
             "resolve_effective_node_access(",
             "allows_role(",
             "resolve_locator(",
