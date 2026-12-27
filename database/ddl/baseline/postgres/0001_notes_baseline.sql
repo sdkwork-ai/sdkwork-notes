@@ -402,3 +402,28 @@ ALTER TABLE notes_ai_feedback ALTER COLUMN organization_id SET DEFAULT '0';
 ALTER TABLE notes_ai_feedback ALTER COLUMN organization_id SET NOT NULL;
 
 COMMIT;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0002_notes_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_notes_page_workspace_id
+    ON notes_page (workspace_id);
+CREATE INDEX IF NOT EXISTS idx_notes_page_parent_page_id
+    ON notes_page (parent_page_id);
+CREATE INDEX IF NOT EXISTS idx_notes_page_search_projection_page_id
+    ON notes_page_search_projection (page_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_job_workspace_id
+    ON notes_ai_job (workspace_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_job_source_job_id
+    ON notes_ai_job_source (job_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_suggestion_workspace_id
+    ON notes_ai_suggestion (workspace_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_suggestion_page_id
+    ON notes_ai_suggestion (page_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_suggestion_ai_job_id
+    ON notes_ai_suggestion (ai_job_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_feedback_workspace_id
+    ON notes_ai_feedback (workspace_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_feedback_job_id
+    ON notes_ai_feedback (job_id);
+CREATE INDEX IF NOT EXISTS idx_notes_ai_feedback_suggestion_id
+    ON notes_ai_feedback (suggestion_id);
