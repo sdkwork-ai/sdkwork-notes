@@ -2,7 +2,7 @@
 > Owner: SDKWork maintainers
 
 Date: 2026-06-08
-Status: Draft for review
+Status: Draft for review (implementation status: the active PostgreSQL contract implements notes_workspace, notes_page, notes_page_search_projection, notes_ai_job, notes_ai_job_source, notes_ai_suggestion, and notes_ai_feedback; other tables in this design remain planned and are not created by the baseline)
 Owner: sdkwork-notes
 Related standards:
 
