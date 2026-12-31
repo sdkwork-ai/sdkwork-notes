@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:45af23a2ab4be06091dc3beea6379c6f2cb347bd275e8b8d5ea9854010a30696",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-notes-app-sdk",
+  "sdkName": "sdkwork-notes-app-sdk",
+  "title": "SDKWork Notes App API SDK",
+  "sdkOwner": "sdkwork-notes",
+  "apiAuthority": "sdkwork-notes-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkNotesAppClient",
+  "packageName": "@sdkwork/notes-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/notes-app-sdk",
+      "transportPackageName": "sdkwork-notes-app-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-app-sdk-typescript",
+      "generatedOutput": "sdkwork-notes-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/notes-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-notes-app-sdk",
+      "transportPackageName": "sdkwork-notes-app-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-app-sdk-python",
+      "generatedOutput": "sdkwork-notes-app-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-notes-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-notes-app-sdk",
+      "transportPackageName": "sdkwork-notes-app-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-app-sdk-go",
+      "generatedOutput": "sdkwork-notes-app-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-notes-app-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-notes-app-sdk",
+      "transportPackageName": "sdkwork-notes-app-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-app-sdk-java",
+      "generatedOutput": "sdkwork-notes-app-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-notes-app-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-notes-app-sdk",
+      "transportPackageName": "sdkwork-notes-app-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-app-sdk-rust",
+      "generatedOutput": "sdkwork-notes-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-app-sdk-rust/generated/server-openapi/README.md",
+      "install": "cargo add sdkwork-notes-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "notes.aiJobs",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiJobs.create",
+          "callPath": "notes.aiJobs.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/ai_jobs",
+          "auth": "dual-token",
+          "summary": "Create an auditable AI job for selected pages, collections, or workspace context."
+        }
+      ]
+    },
+    {
+      "name": "notes.aiSuggestions",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.accept",
+          "callPath": "notes.aiSuggestions.accept",
+          "action": "accept",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/ai_suggestions/{aiSuggestionId}/accept",
+          "auth": "dual-token",
+          "summary": "Accept a reviewable AI suggestion for a Notes page."
+        },
+        {
+          "operationId": "aiSuggestions.reject",
+          "callPath": "notes.aiSuggestions.reject",
+          "action": "reject",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/ai_suggestions/{aiSuggestionId}/reject",
+          "auth": "dual-token",
+          "summary": "Reject a reviewable AI suggestion for a Notes page."
+        },
+        {
+          "operationId": "aiSuggestions.apply",
+          "callPath": "notes.aiSuggestions.apply",
+          "action": "apply",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/ai_suggestions/{aiSuggestionId}/apply",
+          "auth": "dual-token",
+          "summary": "Apply an accepted AI suggestion to Drive-backed page content."
+        }
+      ]
+    },
+    {
+      "name": "notes.aiSuggestions.feedback",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.feedback.create",
+          "callPath": "notes.aiSuggestions.feedback.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/ai_suggestions/{aiSuggestionId}/feedback",
+          "auth": "dual-token",
+          "summary": "Record user feedback for an AI suggestion quality loop."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.list",
+          "callPath": "notes.pages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/workspaces/{workspaceId}/pages",
+          "auth": "dual-token",
+          "summary": "List pages in a workspace."
+        },
+        {
+          "operationId": "pages.create",
+          "callPath": "notes.pages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/workspaces/{workspaceId}/pages",
+          "auth": "dual-token",
+          "summary": "Create a Drive-backed Notes page."
+        },
+        {
+          "operationId": "pages.retrieve",
+          "callPath": "notes.pages.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/pages/{pageId}",
+          "auth": "dual-token",
+          "summary": "Retrieve Notes page metadata and Drive binding references."
+        },
+        {
+          "operationId": "pages.update",
+          "callPath": "notes.pages.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/app/v3/api/notes/pages/{pageId}",
+          "auth": "dual-token",
+          "summary": "Update mutable Notes page metadata."
+        },
+        {
+          "operationId": "pages.remoteApply",
+          "callPath": "notes.pages.remoteApply",
+          "action": "remoteApply",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/pages/{pageId}/remote_apply",
+          "auth": "dual-token",
+          "summary": "Apply a queued sync mutation to a Notes page."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages.aiSuggestions",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.aiSuggestions.list",
+          "callPath": "notes.pages.aiSuggestions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/pages/{pageId}/ai_suggestions",
+          "auth": "dual-token",
+          "summary": "List reviewable AI suggestions for a Notes page."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages.content",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.content.retrieve",
+          "callPath": "notes.pages.content.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/pages/{pageId}/content",
+          "auth": "dual-token",
+          "summary": "Retrieve Drive-backed page content through the Notes facade."
+        },
+        {
+          "operationId": "pages.content.update",
+          "callPath": "notes.pages.content.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/notes/pages/{pageId}/content",
+          "auth": "dual-token",
+          "summary": "Update Drive-backed page content and refresh Notes current version pointers."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages.versions",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.versions.list",
+          "callPath": "notes.pages.versions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/pages/{pageId}/versions",
+          "auth": "dual-token",
+          "summary": "List Drive node versions for a Notes page through the Notes business facade."
+        },
+        {
+          "operationId": "pages.versions.restore",
+          "callPath": "notes.pages.versions.restore",
+          "action": "restore",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/pages/{pageId}/versions/{driveVersionId}/restore",
+          "auth": "dual-token",
+          "summary": "Restore a Drive-owned page content version through the Notes business facade."
+        }
+      ]
+    },
+    {
+      "name": "notes.search",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "search.list",
+          "callPath": "notes.search.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/search",
+          "auth": "dual-token",
+          "summary": "Search Notes page projections while preserving Drive version provenance."
+        }
+      ]
+    },
+    {
+      "name": "notes.workspaces",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "workspaces.list",
+          "callPath": "notes.workspaces.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/workspaces",
+          "auth": "dual-token",
+          "summary": "List Notes workspaces visible to the current app principal."
+        },
+        {
+          "operationId": "workspaces.create",
+          "callPath": "notes.workspaces.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/notes/workspaces",
+          "auth": "dual-token",
+          "summary": "Create a Notes workspace and bind it to a Drive Notes space or compatible app-upload space."
+        }
+      ]
+    },
+    {
+      "name": "notes.workspaces.bootstrap",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "workspaces.bootstrap.retrieve",
+          "callPath": "notes.workspaces.bootstrap.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/notes/workspaces/{workspaceId}/bootstrap",
+          "auth": "dual-token",
+          "summary": "Retrieve workspace bootstrap metadata for editor startup."
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-app-sdk",
+      "role": "appbase-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-app-sdk",
+        "rust": "sdkwork-iam-app-sdk",
+        "java": "com.sdkwork:sdkwork-iam-app-sdk",
+        "python": "sdkwork-iam-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-app-sdk",
+      "role": "drive-app-file-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.app",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-app-sdk",
+        "rust": "sdkwork-drive-app-sdk",
+        "java": "com.sdkwork:sdkwork-drive-app-sdk",
+        "python": "sdkwork-drive-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/notes-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-notes-app-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-notes-app-sdk-rust/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-notes-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

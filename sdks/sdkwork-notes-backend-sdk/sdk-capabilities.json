@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:e825354bd6a5a4f53898781b0842542302e84c361d734ed3f4288213aa5baa14",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-notes-backend-sdk",
+  "sdkName": "sdkwork-notes-backend-sdk",
+  "title": "SDKWork Notes Backend API SDK",
+  "sdkOwner": "sdkwork-notes",
+  "apiAuthority": "sdkwork-notes-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkNotesBackendClient",
+  "packageName": "@sdkwork/notes-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/notes-backend-sdk",
+      "transportPackageName": "sdkwork-notes-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-notes-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/notes-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-notes-backend-sdk",
+      "transportPackageName": "sdkwork-notes-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-backend-sdk-python",
+      "generatedOutput": "sdkwork-notes-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-notes-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-notes-backend-sdk",
+      "transportPackageName": "sdkwork-notes-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-backend-sdk-go",
+      "generatedOutput": "sdkwork-notes-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-notes-backend-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-notes-backend-sdk",
+      "transportPackageName": "sdkwork-notes-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-backend-sdk-java",
+      "generatedOutput": "sdkwork-notes-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-notes-backend-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-notes-backend-sdk",
+      "transportPackageName": "sdkwork-notes-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-backend-sdk-rust",
+      "generatedOutput": "sdkwork-notes-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-backend-sdk-rust/generated/server-openapi/README.md",
+      "install": "cargo add sdkwork-notes-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "notes.aiJobs",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiJobs.cancel",
+          "callPath": "notes.aiJobs.cancel",
+          "action": "cancel",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_jobs/{aiJobId}/cancel",
+          "auth": "dual-token",
+          "summary": "Cancel a running AI job through backend-admin controls."
+        },
+        {
+          "operationId": "aiJobs.claim",
+          "callPath": "notes.aiJobs.claim",
+          "action": "claim",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_jobs/{aiJobId}/claim",
+          "auth": "dual-token",
+          "summary": "Claim a queued AI job for backend worker execution."
+        },
+        {
+          "operationId": "aiJobs.complete",
+          "callPath": "notes.aiJobs.complete",
+          "action": "complete",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_jobs/{aiJobId}/complete",
+          "auth": "dual-token",
+          "summary": "Complete a running AI job and persist reviewable suggestions."
+        }
+      ]
+    },
+    {
+      "name": "notes.aiJobs.admin",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiJobs.admin.list",
+          "callPath": "notes.aiJobs.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/ai_jobs",
+          "auth": "dual-token",
+          "summary": "List AI jobs for backend-admin review."
+        },
+        {
+          "operationId": "aiJobs.admin.retrieve",
+          "callPath": "notes.aiJobs.admin.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/ai_jobs/{aiJobId}",
+          "auth": "dual-token",
+          "summary": "Retrieve backend-admin AI job details."
+        }
+      ]
+    },
+    {
+      "name": "notes.aiSuggestions",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.accept",
+          "callPath": "notes.aiSuggestions.accept",
+          "action": "accept",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_suggestions/{aiSuggestionId}/accept",
+          "auth": "dual-token",
+          "summary": "Accept an AI suggestion through backend-admin controls."
+        },
+        {
+          "operationId": "aiSuggestions.reject",
+          "callPath": "notes.aiSuggestions.reject",
+          "action": "reject",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_suggestions/{aiSuggestionId}/reject",
+          "auth": "dual-token",
+          "summary": "Reject an AI suggestion through backend-admin controls."
+        },
+        {
+          "operationId": "aiSuggestions.apply",
+          "callPath": "notes.aiSuggestions.apply",
+          "action": "apply",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/ai_suggestions/{aiSuggestionId}/apply",
+          "auth": "dual-token",
+          "summary": "Apply an accepted AI suggestion through backend-admin controls."
+        }
+      ]
+    },
+    {
+      "name": "notes.aiSuggestions.feedback",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "aiSuggestions.feedback.list",
+          "callPath": "notes.aiSuggestions.feedback.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/ai_suggestions/{aiSuggestionId}/feedback",
+          "auth": "dual-token",
+          "summary": "List AI suggestion feedback for backend-admin quality review."
+        }
+      ]
+    },
+    {
+      "name": "notes.diagnostics.driveOrphans",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "diagnostics.driveOrphans.list",
+          "callPath": "notes.diagnostics.driveOrphans.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/diagnostics/drive_orphans",
+          "auth": "dual-token",
+          "summary": "List Notes metadata records with missing or inconsistent Drive bindings."
+        },
+        {
+          "operationId": "diagnostics.driveOrphans.create",
+          "callPath": "notes.diagnostics.driveOrphans.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/diagnostics/drive_orphans",
+          "auth": "dual-token",
+          "summary": "Queue repair for Notes metadata records with inconsistent Drive bindings."
+        }
+      ]
+    },
+    {
+      "name": "notes.indexJobs",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "indexJobs.list",
+          "callPath": "notes.indexJobs.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/index_jobs",
+          "auth": "dual-token",
+          "summary": "List Notes index and projection jobs."
+        },
+        {
+          "operationId": "indexJobs.create",
+          "callPath": "notes.indexJobs.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/index_jobs",
+          "auth": "dual-token",
+          "summary": "Create an index or projection job."
+        },
+        {
+          "operationId": "indexJobs.retrieve",
+          "callPath": "notes.indexJobs.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/index_jobs/{indexJobId}",
+          "auth": "dual-token",
+          "summary": "Retrieve an index or projection job."
+        }
+      ]
+    },
+    {
+      "name": "notes.workspaces.admin",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "workspaces.admin.list",
+          "callPath": "notes.workspaces.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/workspaces",
+          "auth": "dual-token",
+          "summary": "List Notes workspaces for backend-admin governance."
+        },
+        {
+          "operationId": "workspaces.admin.retrieve",
+          "callPath": "notes.workspaces.admin.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/notes/workspaces/{workspaceId}",
+          "auth": "dual-token",
+          "summary": "Retrieve backend-admin workspace diagnostics."
+        },
+        {
+          "operationId": "workspaces.admin.update",
+          "callPath": "notes.workspaces.admin.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/notes/workspaces/{workspaceId}",
+          "auth": "dual-token",
+          "summary": "Update backend-admin workspace governance fields."
+        }
+      ]
+    },
+    {
+      "name": "notes.workspaces.projection",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "workspaces.projection.rebuild",
+          "callPath": "notes.workspaces.projection.rebuild",
+          "action": "rebuild",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/notes/workspaces/{workspaceId}/projection_rebuild",
+          "auth": "dual-token",
+          "summary": "Queue a projection rebuild for a Notes workspace."
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-backend-sdk",
+      "role": "appbase-backend-management-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-backend-api",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-backend-sdk",
+        "rust": "sdkwork-iam-backend-sdk",
+        "java": "com.sdkwork:sdkwork-iam-backend-sdk",
+        "python": "sdkwork-iam-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-backend-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-backend-sdk",
+      "role": "drive-backend-file-governance-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive.backend",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-backend-sdk",
+        "rust": "sdkwork-drive-backend-sdk",
+        "java": "com.sdkwork:sdkwork-drive-backend-sdk",
+        "python": "sdkwork-drive-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-drive-backend-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/notes-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-notes-backend-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-notes-backend-sdk-rust/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-notes-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

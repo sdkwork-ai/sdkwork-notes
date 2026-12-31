@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:1f878d06b1cc53a6474e5479955051f191aa4c9131bcea2af7a3cd407a1c2ec3",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-notes-sdk",
+  "sdkName": "sdkwork-notes-sdk",
+  "title": "SDKWork Notes Open API SDK",
+  "sdkOwner": "sdkwork-notes",
+  "apiAuthority": "sdkwork-notes-open-api",
+  "apiPrefix": "/notes/v3/api",
+  "surface": "open-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "api-key"
+  ],
+  "primaryClient": "SdkworkNotesOpenClient",
+  "packageName": "@sdkwork/notes-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/notes-sdk",
+      "transportPackageName": "sdkwork-notes-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-sdk-typescript",
+      "generatedOutput": "sdkwork-notes-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/notes-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-notes-sdk",
+      "transportPackageName": "sdkwork-notes-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-sdk-python",
+      "generatedOutput": "sdkwork-notes-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-notes-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-notes-sdk",
+      "transportPackageName": "sdkwork-notes-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-sdk-go",
+      "generatedOutput": "sdkwork-notes-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-notes-sdk",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-notes-sdk",
+      "transportPackageName": "sdkwork-notes-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-sdk-java",
+      "generatedOutput": "sdkwork-notes-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-notes-sdk:LATEST",
+      "status": "declared",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-notes-sdk",
+      "transportPackageName": "sdkwork-notes-sdk-generated-typescript",
+      "workspace": "sdkwork-notes-sdk-rust",
+      "generatedOutput": "sdkwork-notes-sdk-rust/generated/server-openapi",
+      "generatedReadme": "sdkwork-notes-sdk-rust/generated/server-openapi/README.md",
+      "install": "cargo add sdkwork-notes-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "notes.exports",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "exports.create",
+          "callPath": "notes.exports.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/notes/v3/api/exports",
+          "auth": "api-key",
+          "summary": "Create an export job for pages, collections, or a workspace."
+        },
+        {
+          "operationId": "exports.retrieve",
+          "callPath": "notes.exports.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/exports/{exportId}",
+          "auth": "api-key",
+          "summary": "Retrieve export job status."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.list",
+          "callPath": "notes.pages.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/pages",
+          "auth": "api-key",
+          "summary": "List pages available to the API key context."
+        },
+        {
+          "operationId": "pages.create",
+          "callPath": "notes.pages.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/notes/v3/api/pages",
+          "auth": "api-key",
+          "summary": "Create a Drive-backed page through Open API."
+        },
+        {
+          "operationId": "pages.retrieve",
+          "callPath": "notes.pages.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/pages/{pageId}",
+          "auth": "api-key",
+          "summary": "Retrieve page metadata through Open API."
+        },
+        {
+          "operationId": "pages.update",
+          "callPath": "notes.pages.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/notes/v3/api/pages/{pageId}",
+          "auth": "api-key",
+          "summary": "Update page metadata through Open API."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages.content",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.content.retrieve",
+          "callPath": "notes.pages.content.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/pages/{pageId}/content",
+          "auth": "api-key",
+          "summary": "Retrieve Drive-backed page content through the Notes Open API facade."
+        },
+        {
+          "operationId": "pages.content.update",
+          "callPath": "notes.pages.content.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/notes/v3/api/pages/{pageId}/content",
+          "auth": "api-key",
+          "summary": "Update Drive-backed page content through Open API."
+        }
+      ]
+    },
+    {
+      "name": "notes.pages.versions",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "pages.versions.list",
+          "callPath": "notes.pages.versions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/pages/{pageId}/versions",
+          "auth": "api-key",
+          "summary": "List Drive node versions for a Notes page."
+        },
+        {
+          "operationId": "pages.versions.restore",
+          "callPath": "notes.pages.versions.restore",
+          "action": "restore",
+          "httpMethod": "POST",
+          "path": "/notes/v3/api/pages/{pageId}/versions/{driveVersionId}/restore",
+          "auth": "api-key",
+          "summary": "Restore a Drive-owned page content version through Open API."
+        }
+      ]
+    },
+    {
+      "name": "notes.search",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "search.list",
+          "callPath": "notes.search.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/search",
+          "auth": "api-key",
+          "summary": "Search page projections through Open API."
+        }
+      ]
+    },
+    {
+      "name": "notes.workspaces",
+      "tag": "notes",
+      "operations": [
+        {
+          "operationId": "workspaces.list",
+          "callPath": "notes.workspaces.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/notes/v3/api/workspaces",
+          "auth": "api-key",
+          "summary": "List workspaces available to the API key context."
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/notes-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-notes-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-notes-sdk-rust/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/verify-notes-contract-foundation.mjs"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
