@@ -1,6 +1,6 @@
 {
   "name": "@sdkwork/notes-app-sdk",
-  "version": "0.1.6",
+  "version": "0.1.8",
   "description": "SDKWork sdkwork-notes-app-sdk composed consumer facade.",
   "type": "module",
   "private": false,
